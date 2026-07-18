@@ -1,4 +1,8 @@
 # BCA_self-training
 All my practice codes before my admission in a BCA college.
-# program1 = Calculate the Binomial Coefficient of n & r ( nCr ).
-# program2 = Calculating Digit Sum.
+# program1 = Calculate the Binomial Coefficient of n & r ( nCr ). [ NB1 / Pg-3]
+# program2 = Calculating Digit Sum. [ NB1 / Pg-2]
+# program3 = Printing all prime numbers upto n. [ NB1 / Pg-5]
+# program4 = Finding (n)th Fibonacci. [ NB1 / Pg-6]
+# program5 = Checking for Leep Year. [ NB1 / Pg-7]
+# program6 = Checking how many Factors a number have and Printing them. [ NB1 / Pg-10]
