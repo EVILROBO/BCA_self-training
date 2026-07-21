@@ -11,5 +11,9 @@ All my practice codes before my admission in a BCA college.
 
                 ARRAY
 # program7 = Calculating Sum and Product of an Array. [ NB1 / Pg-11]
-# program8 = Swaping Max and Min within an Array. [NB1 / Pg-12]
+# program8 = Swaping Max and Min within an Array. [ NB1 / Pg-12]
+# program9 = Printing all unique values of an Array. [ NB1 / Pg-13]
+# program10 = Printing Intersection (common values) of 2 Arrays. [ NB1 / Pg-14]
+# program11 = Cecking if the Array is Palindrome or not. [ NB1 / Pg-15]
+# program12 = (Dutch National Falg) Seperating 0s, 1s and 2s in an Array without using second array. [ NB1 / Pg-16]
 
