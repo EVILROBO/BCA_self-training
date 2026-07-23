@@ -17,3 +17,7 @@ All my practice codes before my admission in a BCA college.
 # program11 = Cecking if the Array is Palindrome or not. [ NB1 / Pg-15]
 # program12 = (Dutch National Falg) Seperating 0s, 1s and 2s in an Array without using second array. [ NB1 / Pg-16]
 
+                VECTOR
+# program13 = WAP to print even numbers and there count using vectors. [ NB1 / Pg-18]
+
+
