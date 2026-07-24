@@ -20,4 +20,3 @@ All my practice codes before my admission in a BCA college.
                 VECTOR
 # program13 = WAP to print even numbers and there count using vectors. [ NB1 / Pg-18]
 
-
