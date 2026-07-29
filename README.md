@@ -3,3 +3,4 @@
 # prep3 = Checking weather a vector is shorted or not.
 # prep4 = Searching for the target.( Work for duplicate target also)
 # prep5 = Replacing the duplictes form a Vector.
+# prep6 = (reveison of prep4) Target not found added.
