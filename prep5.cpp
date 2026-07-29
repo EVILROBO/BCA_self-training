@@ -3,7 +3,7 @@
 using namespace std;
 
 vector<int> removeDuplicates( vector<int>& vect){
-    vector<int> newvect;
+    vector<int> newVect;
     int num;
     for( int i=0; i<vect.size();i++){
         bool isDuplicate=false;
@@ -14,10 +14,10 @@ vector<int> removeDuplicates( vector<int>& vect){
             }
         }
         if( isDuplicate == false){
-            newvect.push_back( vect[i]);
+            newVect.push_back( vect[i]);
         }
     }
-    return newvect;
+    return newVect;
 }
 
 int main(){
