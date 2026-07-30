@@ -4,3 +4,4 @@
 # prep4 = Searching for the target.( Work for duplicate target also)
 # prep5 = Replacing the duplictes form a Vector.
 # prep6 = (reveison of prep4) Target not found added.
+# prep7 = Finding the second largest number.
