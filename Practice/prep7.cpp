@@ -2,7 +2,7 @@
 #include<vector>
 using namespace std;
 
-int secondLargest( vector<int> vect){
+int secondLargest( vector<int>& vect){
     int largest=0, larger=0;
     for( int i=0; i<vect.size(); i++){
         if( vect[i]>largest){
