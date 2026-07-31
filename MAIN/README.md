@@ -19,6 +19,7 @@ All my practice codes before my admission in a BCA college.
 
                 VECTOR
 # program13 = WAP to print even numbers and there count using vectors. [NB1/Pg-18]
-# program14 = Searching for a given target and return it's index. [NB/Pg-20]
-
+# program14 = Searching for a given target and return it's index. [NB1/Pg-20]
+# program15 = Printing all possible Sub-Array. [NB2/Pg-32]
+# program16 = Maximum Subarray Sum (Broot Force Approach). [NB]
 
