@@ -3,7 +3,7 @@
 using namespace std;
 
 int subarraySum( vector<int>& vect){
-    int sum=0,maxSum=0, start, end;
+    int sum,maxSum=0, start, end;
     for( start=0; start<vect.size(); start++){
         sum=0;
         for(end=start; end<vect.size(); end++){
