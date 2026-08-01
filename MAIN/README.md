@@ -23,4 +23,8 @@ All my practice codes before my admission in a BCA college.
 # program15 = Printing all possible Sub-Array. [NB2/Pg-32]
 # program16 = Maximum Subarray Sum (Broot Force Approach). [NB1/Pg-21]
 # program17 = (Kadane's Algorithm) Maximum Subarray Sum. [NB2/Pg-33]
+# program18 = Pair Sum (Broot Force Approach). [NB2/Pg-34]
+# program19 = Pair Sum (Two Pointer Approach). [NB2/Pg-35]
+# program20 = Finding Majority Element ( Broot Force Approach). [NB2/Pg-36]
+
 
