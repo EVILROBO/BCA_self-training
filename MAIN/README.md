@@ -26,5 +26,7 @@ All my practice codes before my admission in a BCA college.
 # program18 = Pair Sum (Broot Force Approach). [NB2/Pg-34]
 # program19 = Pair Sum (Two Pointer Approach). [NB2/Pg-35]
 # program20 = Finding Majority Element ( Broot Force Approach). [NB2/Pg-36]
+# program21 = Finding Majority Element ( Sorting Approach). [NB2/Pg-37]
+# program22 = Finding Majority Element ( Moore's Voting Algo Approach). [NB2/Pg-38]
 
 
