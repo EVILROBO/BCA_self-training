@@ -15,7 +15,16 @@ int majorityElement( vector<int>& vect){
             count--;
         }
     }
-    return answer;
+    count=0;
+    for( int i: vect){
+        if( answer== i){
+            count++;
+        }
+        if( count>vect.size()/2){
+            return answer;
+        }
+    }
+    return -1;
 }
 
 int main(){

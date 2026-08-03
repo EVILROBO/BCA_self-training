@@ -6,4 +6,6 @@
 # prep6 = (reveison of prep4) Target not found added.
 # prep7 = Finding the second largest number.
 # prep8 = Shifting all 0s to the end and keeping non 0s as it is.
+# prep9 = Practice of program21.
+# prep10 = Practice of program22.
 
