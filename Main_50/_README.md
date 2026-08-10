@@ -30,4 +30,4 @@ All my practice codes before my admission in a BCA college.
 # program22 = Finding Majority Element ( Moore's Voting Algo Approach). [NB2/Pg-38]
 # program23 = Compute x^n, Binary Exponentiation ( Only Positive Numbers). [NB2/Pg-44]
 # program24 = Compute x^n, Binary Exponentiation ( All type of Numbers). [NB2/Pg-45]
-
+# program25 = Finding maximum profit form buying and selling stock. [NB2/Pg-46]
